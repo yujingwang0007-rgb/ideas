@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 数据和导出文件
+kb_data/
+kb_export/
+*.db
+
+# 配置文件（可能含密钥）
+kb_config.json
+token.json
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 环境
+.env
+.venv/
+venv/
